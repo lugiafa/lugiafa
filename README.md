@@ -1,4 +1,4 @@
-## Hi there 👋
+## 电子科技大学集成电路与集成系统本科生
 
 <!--
 **lugiafa/lugiafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
